@@ -1,5 +1,5 @@
 {
-  "name": "workspace",
+  "name": "yojana-connect",
   "version": "0.0.0",
   "license": "MIT",
   "private": true,
@@ -7,10 +7,9 @@
     "dev": "concurrently -n FRONTEND,BACKEND \"pnpm frontend\" \"pnpm backend\"",
     "frontend": "pnpm --filter @workspace/yojana-connect dev",
     "frontend:build": "pnpm --filter @workspace/yojana-connect build",
-    "backend": "npm --prefix backend-mysql start",
+    "backend": "pnpm --filter @workspace/backend dev",
     "build": "pnpm run typecheck && pnpm -r --if-present run build",
-    "typecheck:libs": "tsc --build",
-    "typecheck": "pnpm run typecheck:libs && pnpm -r --filter \"./artifacts/**\" --filter \"./scripts\" --if-present run typecheck"
+    "typecheck": "pnpm -r --if-present run typecheck"
   },
   "devDependencies": {
     "@rollup/rollup-win32-x64-msvc": "^4.60.3",
