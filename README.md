@@ -1,15 +1,29 @@
-# Yojana Connect
+# Yojna Connect
 
-An intelligent platform for discovering government welfare schemes in India.
+A civic technology platform that helps Indian citizens discover central and state government welfare schemes based on age, income, and sector.
+
+## Overview
+
+Yojna Connect bridges the gap between citizens and government benefits. Users select their age group, browse filtered schemes, read eligibility details, and find application steps — all in one place. The platform supports English and Hindi.
+
+## Features
+
+- **Age-based discovery** — Personalized scheme lists for teens, young adults, middle-aged users, and senior citizens
+- **Search and filters** — Filter by sector, income limit, and keywords across central and state programs
+- **Scheme details** — Eligibility, required documents, application steps, deadlines, and official links
+- **Popular schemes** — Surface high-impact programs relevant to each age group
+- **Scheme guide** — Built-in help assistant with quick answers on common welfare programs
+- **Bilingual UI** — English and Hindi interface support
+- **REST API** — Backend endpoints for schemes, sectors, and platform statistics
 
 ## Project Structure
 
 ```
-YOJNACONNECT/
+yojna-connect/
 ├── frontend/     React + TypeScript + Vite
 ├── backend/      Node.js + Express + MySQL
 ├── database/     SQL schema and seed data
-└── docs/         Documentation
+└── docs/         Setup and configuration guides
 ```
 
 ## Prerequisites
@@ -18,28 +32,31 @@ YOJNACONNECT/
 - pnpm 9+
 - MySQL 8+
 
-## Setup
+## Quick Start
 
-1. Install dependencies:
+1. **Install dependencies**
 
    ```bash
    pnpm install
    ```
 
-2. Import the database:
+2. **Set up the database**
 
    ```bash
+   mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS yojanaconnect;"
    mysql -u root -p yojanaconnect < database/yojanaconnect.sql
    ```
 
-3. Configure environment variables:
+3. **Configure environment variables**
 
    ```bash
    cp .env.example .env
    cp backend/.env.example backend/.env
    ```
 
-4. Start development servers:
+   Update `backend/.env` with your MySQL credentials.
+
+4. **Start development servers**
 
    ```bash
    pnpm dev
@@ -58,8 +75,46 @@ YOJNACONNECT/
 | `pnpm build` | Typecheck and build all packages |
 | `pnpm typecheck` | Run TypeScript checks |
 
+## API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/api/healthz` | Health check |
+| `GET` | `/api/schemes` | List schemes (supports age, sector, income, search filters) |
+| `GET` | `/api/schemes/:id` | Get scheme details |
+| `GET` | `/api/schemes/:id/related` | Get related schemes |
+| `GET` | `/api/schemes/stats` | Platform statistics |
+| `GET` | `/api/schemes/popular` | Popular schemes by age group |
+| `GET` | `/api/sectors` | List available sectors |
+
 ## Tech Stack
 
-- **Frontend:** React, TypeScript, Vite, Tailwind CSS, TanStack Query
-- **Backend:** Node.js, Express.js, MySQL
-- **Database:** MySQL
+| Layer | Technologies |
+|-------|-------------|
+| Frontend | React, TypeScript, Vite, Tailwind CSS, TanStack Query, Wouter |
+| Backend | Node.js, Express.js |
+| Database | MySQL |
+| Tooling | pnpm workspaces, TypeScript |
+
+## Production Build
+
+```bash
+pnpm build
+```
+
+Frontend output is written to `frontend/dist`.
+
+## Documentation
+
+See [docs/SETUP.md](docs/SETUP.md) for detailed setup instructions.
+
+## Author
+
+**Prakhar Kumar** — Computer Science & Engineering student at Sathyabama Institute of Science and Technology, Chennai.
+
+- GitHub: [@prakhar04kr](https://github.com/prakhar04kr)
+- LinkedIn: [Prakhar Kumar](https://in.linkedin.com/in/prakhar-kumar-7512aa311)
+
+## License
+
+MIT
