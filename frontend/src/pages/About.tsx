@@ -26,6 +26,9 @@ import {
   Linkedin,
   GraduationCap,
   User,
+  MapPin,
+  RefreshCw,
+  Cloud,
 } from "lucide-react";
 
 const features = [
@@ -34,6 +37,18 @@ const features = [
     title: "Smart Scheme Discovery",
     description:
       "Browse central and state welfare programs with intelligent categorization and relevance scoring.",
+  },
+  {
+    icon: MapPin,
+    title: "State Scheme Catalog",
+    description:
+      "Explore verified state welfare schemes across 12 major states — at least 10 programmes per state, with filters by state, sector, and eligibility.",
+  },
+  {
+    icon: RefreshCw,
+    title: "Weekly AI Database Updates",
+    description:
+      "Central and state scheme data refreshes automatically every Sunday at 12:00 AM IST so listings stay current without manual redeploys.",
   },
   {
     icon: Sparkles,
@@ -45,25 +60,25 @@ const features = [
     icon: Filter,
     title: "Advanced Search & Filters",
     description:
-      "Narrow results by ministry, income limit, sector, and location to find schemes that fit you.",
+      "Narrow results by ministry, income limit, sector, and state to find schemes that fit you.",
   },
   {
     icon: BarChart3,
-    title: "Analytics Dashboard",
+    title: "Live Scheme Statistics",
     description:
-      "View scheme statistics, popularity trends, and sector-wise distribution at a glance.",
+      "See totals for central vs state schemes, popularity ranking, and sector coverage at a glance.",
   },
   {
     icon: Bot,
-    title: "AI-Powered Assistance",
+    title: "Guided Help Assistant",
     description:
-      "Get guided help through an integrated assistant that answers questions about schemes and eligibility.",
+      "Get quick answers on common welfare programmes, eligibility questions, and how to apply.",
   },
   {
-    icon: Shield,
-    title: "Secure User Accounts",
+    icon: Cloud,
+    title: "Cloud-Ready API",
     description:
-      "Session-based access with JWT authentication keeps your preferences and data protected.",
+      "Lightweight, cached Express API with pagination and indexes — built to scale on Google Cloud VMs.",
   },
   {
     icon: Smartphone,
@@ -73,48 +88,54 @@ const features = [
   },
   {
     icon: Database,
-    title: "Real-Time Data Access",
+    title: "Always-Fresh Data Access",
     description:
-      "Live API connections ensure scheme information is always current and up to date.",
+      "Live MySQL-backed API plus weekly sync jobs keep scheme details accurate for citizens.",
   },
 ];
 
 const techStack = {
-  frontend: ["React", "TypeScript", "Vite", "Tailwind CSS"],
-  backend: ["Node.js", "Express.js"],
-  database: ["MySQL"],
-  authentication: ["JWT"],
-  analytics: ["Linear Regression", "Recommendation Logic"],
+  frontend: ["React", "TypeScript", "Vite", "Tailwind CSS", "English + Hindi UI"],
+  backend: ["Node.js", "Express.js", "In-memory TTL cache", "Connection pooling"],
+  database: ["MySQL 8", "Indexed filters", "sync_runs audit log"],
+  automation: [
+    "Weekly Sunday 12:00 AM IST scheme sync",
+    "Central + state UPSERT pipeline",
+    "Optional data.gov.in / JSON feed hooks",
+  ],
+  analytics: ["Age & sector matching", "Popularity scoring", "Related-scheme suggestions"],
   deployment: [
-    "Docker compatible architecture",
-    "Cloud deployment support",
+    "Google Cloud Compute Engine",
+    "nginx + PM2 + Let's Encrypt",
+    "yojnaconnect.prakharkr.online",
   ],
 };
 
 const architectureSteps = [
-  { label: "User", description: "Citizens access the portal via web browser" },
-  { label: "Frontend", description: "React SPA with Vite and Tailwind CSS" },
-  { label: "REST API", description: "Express.js endpoints for scheme data" },
-  { label: "Database", description: "MySQL stores schemes, sectors, and metadata" },
-  { label: "Analytics Layer", description: "Recommendation engine and predictive models" },
+  { label: "Citizen", description: "Browse schemes on web (desktop or mobile)" },
+  { label: "Frontend", description: "React SPA — central, state, and age-based discovery" },
+  { label: "REST API", description: "Lightweight Express API with caching & pagination" },
+  { label: "MySQL", description: "Central + state schemes, sectors, and sync metadata" },
+  { label: "Weekly Sync Job", description: "Sunday 12:00 AM IST AI/catalog refresh for all schemes" },
 ];
 
 const roadmapPhases = [
   { phase: "Phase 1", status: "Completed", title: "Core Platform", done: true },
-  { phase: "Phase 2", status: "Completed", title: "Authentication System", done: true },
-  { phase: "Phase 3", status: "Completed", title: "Analytics Dashboard", done: true },
-  { phase: "Phase 4", status: "In Progress", title: "Recommendation Engine", done: false, active: true },
-  { phase: "Phase 5", status: "Planned", title: "Government API Integration", done: false },
-  { phase: "Phase 6", status: "Planned", title: "Multilingual Support", done: false },
-  { phase: "Phase 7", status: "Planned", title: "Mobile Application", done: false },
+  { phase: "Phase 2", status: "Completed", title: "Central Scheme Discovery", done: true },
+  { phase: "Phase 3", status: "Completed", title: "State Schemes (12 states)", done: true },
+  { phase: "Phase 4", status: "Completed", title: "Weekly AI DB Updates", done: true },
+  { phase: "Phase 5", status: "Completed", title: "GCP Cloud Deploy + Domain", done: true },
+  { phase: "Phase 6", status: "In Progress", title: "Deeper Gov API Feeds", done: false, active: true },
+  { phase: "Phase 7", status: "Planned", title: "Richer Multilingual Content", done: false },
+  { phase: "Phase 8", status: "Planned", title: "Mobile Application", done: false },
 ];
 
 const securityItems = [
-  "JWT Authentication",
-  "Protected Routes",
-  "Input Validation",
-  "Secure API Access",
   "Environment Variable Protection",
+  "Input Validation",
+  "Secure API Error Handling",
+  "HTTPS (Let's Encrypt)",
+  "Least-privilege DB user",
 ];
 
 function SectionHeading({
@@ -147,19 +168,29 @@ export default function About() {
             Yojna Connect
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            An intelligent platform designed to simplify government scheme
-            discovery through modern web technologies, analytics, and
-            personalized recommendations.
+            Discover central and state government welfare schemes in one place —
+            with personalized filters and an automated weekly database refresh
+            that keeps listings up to date.
           </p>
           <p className="text-base text-muted-foreground max-w-xl mx-auto">
             Our mission is to bridge the information gap between citizens and
             government welfare programs — making every eligible benefit
             discoverable, understandable, and accessible.
           </p>
-          <div className="pt-4">
+          <div className="flex flex-wrap justify-center gap-2 pt-2">
+            <Badge variant="outline">Central schemes</Badge>
+            <Badge variant="outline">12 states · 10+ schemes each</Badge>
+            <Badge variant="outline">Sunday 12 AM IST auto-sync</Badge>
+          </div>
+          <div className="pt-4 flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/schemes">
-              <Button size="lg" className="text-base px-8">
+              <Button size="lg" className="text-base px-8 w-full sm:w-auto">
                 Explore Schemes
+              </Button>
+            </Link>
+            <Link href="/state-schemes">
+              <Button size="lg" variant="outline" className="text-base px-8 w-full sm:w-auto">
+                Browse State Schemes
               </Button>
             </Link>
           </div>
@@ -176,9 +207,10 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-6">
             {[
               "Simplifying access to welfare schemes across central and state governments",
+              "Unlocking state-wise catalogues so citizens can find local programmes fast",
+              "Keeping data fresh with automated Sunday midnight central + state sync",
               "Reducing information barriers that prevent citizens from claiming benefits",
-              "Improving digital accessibility for users of all technical backgrounds",
-              "Helping users find eligible schemes based on age, income, and sector",
+              "Helping users find eligible schemes based on age, income, sector, and state",
               "Increasing awareness of government benefits through data-driven insights",
             ].map((item) => (
               <div key={item} className="flex gap-3 items-start">
@@ -199,7 +231,7 @@ export default function About() {
             title="Key Features"
             subtitle="Everything you need to discover and understand government schemes"
           />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
             {features.map(({ icon: Icon, title, description }) => (
               <Card key={title} className="border shadow-sm">
                 <CardHeader className="pb-3">
@@ -280,30 +312,34 @@ export default function About() {
       <section className="py-16 px-4">
         <div className="container mx-auto max-w-4xl">
           <SectionHeading
-            title="AI & Analytics"
-            subtitle="Data-driven insights that help citizens find the right schemes"
+            title="AI Updates & Analytics"
+            subtitle="Automated refresh plus smart matching so citizens always see relevant, current schemes"
           />
           <div className="grid sm:grid-cols-2 gap-6">
             {[
               {
-                title: "Recommendation Engine",
-                body: "Analyzes user profiles and scheme attributes to surface the most relevant welfare programs for each visitor.",
+                title: "Weekly AI Database Sync",
+                body: "Every Sunday at 12:00 AM IST, a dedicated sync job UPSERTs central and state schemes into MySQL — inserting new programmes and updating existing ones without downtime.",
               },
               {
-                title: "Predictive Analytics",
-                body: "Uses historical popularity and engagement data to forecast which schemes are most likely to benefit specific demographics.",
+                title: "State + Central Coverage",
+                body: "The pipeline refreshes both Government of India schemes and state welfare catalogues (12 states, 10+ schemes each) so local and national benefits stay discoverable together.",
               },
               {
-                title: "Linear Regression Models",
-                body: "Statistical models identify patterns in eligibility criteria and user preferences to improve match accuracy over time.",
+                title: "Recommendation Matching",
+                body: "Age group, sector, income, and state filters surface the most relevant welfare programs for each visitor — with related-scheme suggestions on detail pages.",
               },
               {
-                title: "User Insights",
-                body: "Aggregated, anonymized usage data helps identify coverage gaps and inform platform improvements.",
+                title: "Popularity & Stats",
+                body: "Live counts of total, central, and state schemes plus popularity scores help highlight high-impact programmes.",
               },
               {
-                title: "Future AI Expansion",
-                body: "Planned integrations include natural language scheme search, document verification assistance, and multilingual chat support.",
+                title: "Extensible Data Feeds",
+                body: "Optional hooks for curated JSON feeds and data.gov.in resources let the weekly job pull richer catalogues as official APIs become available.",
+              },
+              {
+                title: "Guided Assistant",
+                body: "In-app help answers common questions on eligibility, DigiLocker, MyScheme, and how to apply — reducing the time citizens spend hunting across portals.",
               },
             ].map(({ title, body }) => (
               <Card key={title}>
@@ -421,10 +457,10 @@ export default function About() {
                 Prakhar Kumar is a Computer Science &amp; Engineering student
                 passionate about software development, artificial intelligence,
                 full-stack web development, and building impactful technology
-                solutions. Yojna Connect was developed as a modern civic
-                technology platform that combines government scheme discovery
-                with analytics and AI-driven recommendations to create a
-                smarter welfare access experience.
+                solutions. Yojna Connect combines central and state scheme
+                discovery with weekly automated database updates and
+                personalized filters to create a smarter welfare access
+                experience — now live on Google Cloud.
               </p>
 
               <div className="grid sm:grid-cols-2 gap-4">
@@ -484,8 +520,8 @@ export default function About() {
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
             Yojna Connect bridges the gap between citizens and government
-            welfare schemes using technology, analytics, and user-focused
-            design.
+            welfare schemes — central and state — with weekly AI-powered
+            catalogue updates and user-focused design.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
             <Link href="/schemes">
@@ -493,13 +529,13 @@ export default function About() {
                 Explore Schemes
               </Button>
             </Link>
-            <Link href="/central-schemes">
+            <Link href="/state-schemes">
               <Button
                 size="lg"
                 variant="outline"
                 className="w-full sm:w-auto px-8"
               >
-                Open Dashboard
+                State Schemes
               </Button>
             </Link>
           </div>
