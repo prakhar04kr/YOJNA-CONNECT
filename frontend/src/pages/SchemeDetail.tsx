@@ -199,12 +199,31 @@ export default function SchemeDetail() {
 
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-4 pt-6 border-t">
-                  <Button size="lg" className="w-full sm:w-auto text-lg px-8 gap-2" asChild>
-                    <a href={(scheme as any).official_link ?? (scheme as any).officialLink} target="_blank" rel="noopener noreferrer">
-                      {t('detail.apply_now')} <ExternalLink className="w-4 h-4" />
-                    </a>
-                  </Button>
+                <div className="flex flex-col gap-3 pt-6 border-t">
+                  {(() => {
+                    const applyUrl =
+                      (scheme as any).official_link ?? (scheme as any).officialLink;
+                    return (
+                      <>
+                        <Button size="lg" className="w-full sm:w-auto text-lg px-8 gap-2" asChild>
+                          <a href={applyUrl} target="_blank" rel="noopener noreferrer">
+                            {t('detail.apply_now')} <ExternalLink className="w-4 h-4" />
+                          </a>
+                        </Button>
+                        <p className="text-xs text-muted-foreground break-all">
+                          Official apply link: {applyUrl}
+                        </p>
+                        <a
+                          href="https://www.myscheme.gov.in/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-primary underline-offset-4 hover:underline"
+                        >
+                          Or find this scheme on MyScheme.gov.in
+                        </a>
+                      </>
+                    );
+                  })()}
                 </div>
               </div>
             </TabsContent>
@@ -240,14 +259,25 @@ export default function SchemeDetail() {
                 <div className="text-sm font-medium text-muted-foreground uppercase tracking-wider">Official Portal</div>
                 <div className="font-semibold line-clamp-2">{scheme.ministry}</div>
               </div>
-              <Button className="w-full text-base h-12 gap-2" asChild>
-                    <a href={(scheme as any).official_link ?? (scheme as any).officialLink} target="_blank" rel="noopener noreferrer">
-                      {t('detail.apply_now')} <ArrowRight className="w-4 h-4" />
-                    </a>
-              </Button>
-              <p className="text-xs text-center text-muted-foreground">
-                You will be redirected to the official government website.
-              </p>
+              {(() => {
+                const applyUrl =
+                  (scheme as any).official_link ?? (scheme as any).officialLink;
+                return (
+                  <>
+                    <Button className="w-full text-base h-12 gap-2" asChild>
+                      <a href={applyUrl} target="_blank" rel="noopener noreferrer">
+                        {t('detail.apply_now')} <ArrowRight className="w-4 h-4" />
+                      </a>
+                    </Button>
+                    <p className="text-xs text-center text-muted-foreground break-all">
+                      {applyUrl}
+                    </p>
+                    <p className="text-xs text-center text-muted-foreground">
+                      You will be redirected to the official government website.
+                    </p>
+                  </>
+                );
+              })()}
             </CardContent>
           </Card>
 
