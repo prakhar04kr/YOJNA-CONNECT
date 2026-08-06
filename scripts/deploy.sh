@@ -13,7 +13,7 @@ fi
 
 echo "==> Installing dependencies"
 corepack enable >/dev/null 2>&1 || true
-pnpm install --frozen-lockfile
+pnpm install --no-frozen-lockfile
 
 echo "==> Building frontend"
 pnpm frontend:build

@@ -132,7 +132,7 @@ EOF
 chmod 600 backend/.env
 
 log "Installing npm packages and building frontend"
-pnpm install --frozen-lockfile
+pnpm install --no-frozen-lockfile
 pnpm frontend:build
 
 # ---------------------------------------------------------------------------
