@@ -146,6 +146,9 @@ sudo cp "$CONF_TMP" /etc/nginx/sites-available/yojna-connect
 rm -f "$CONF_TMP"
 sudo ln -sf /etc/nginx/sites-available/yojna-connect /etc/nginx/sites-enabled/yojna-connect
 sudo rm -f /etc/nginx/sites-enabled/default
+# Allow nginx (www-data) to traverse the app user's home into frontend/dist
+chmod 755 "$HOME" || true
+chmod -R a+rX "$APP_DIR/frontend/dist" || true
 sudo nginx -t
 sudo systemctl enable --now nginx
 sudo systemctl reload nginx
