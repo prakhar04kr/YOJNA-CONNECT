@@ -26,7 +26,7 @@ export default function StateSchemes() {
   const { data: stats } = useGetSchemesStats();
   const { data: stateSchemes } = useListSchemes({
     isState: true,
-    limit: 100,
+    limit: 200,
   });
 
   const countsByState = useMemo(() => {
