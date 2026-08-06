@@ -14,6 +14,10 @@ out-tsc
 .expo
 .expo-shared
 
+# Runtime logs
+logs/
+*.log
+
 # IDEs and editors
 /.idea
 .project

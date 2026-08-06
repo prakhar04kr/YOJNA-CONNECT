@@ -1,0 +1,5743 @@
+[
+  {
+    "id": "ap-yjr",
+    "name": "YSR Rythu Bharosa",
+    "nameHindi": "वाईएसआर ऋतु भरोसा",
+    "ministry": "Government of Andhra Pradesh - Agriculture",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual financial assistance to eligible farmers / tenant farmers",
+    "description": "Andhra Pradesh farmer investment support scheme via DBT.",
+    "eligibility": [
+      "Eligible landowner / tenant farmer as per AP norms"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Land / tenancy records",
+      "Bank account"
+    ],
+    "howToApply": "1. Ensure farmer registry details\n2. Verification by agriculture department\n3. DBT credit\n\nApply / register on the official portal: https://ysrrythubharosa.ap.gov.in/",
+    "officialLink": "https://ysrrythubharosa.ap.gov.in/",
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "agriculture",
+      "andhra-pradesh"
+    ],
+    "popularityScore": 91
+  },
+  {
+    "id": "ap-amma-vodi",
+    "name": "Amma Vodi",
+    "nameHindi": "अम्मा वोडी",
+    "ministry": "Government of Andhra Pradesh - Education",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "education",
+      "women"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Financial assistance to mothers for sending children to school",
+    "description": "Education incentive scheme encouraging school enrollment and attendance.",
+    "eligibility": [
+      "Mother / guardian of eligible student",
+      "Attendance criteria",
+      "AP resident"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Student enrollment proof",
+      "Bank account"
+    ],
+    "howToApply": "1. School captures beneficiary data\n2. Department verification\n3. Amount via DBT\n\nApply / register on the official portal: https://gsws-nbm.ap.gov.in/",
+    "officialLink": "https://gsws-nbm.ap.gov.in/",
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "education",
+      "andhra-pradesh"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "andhra-pradesh-education-01",
+    "name": "Andhra Pradesh Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://jnanabhumi.ap.gov.in/",
+    "officialLink": "https://jnanabhumi.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "andhra-pradesh-women-01",
+    "name": "Andhra Pradesh Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://gsws-nbm.ap.gov.in/",
+    "officialLink": "https://gsws-nbm.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "andhra-pradesh-farmer-01",
+    "name": "Andhra Pradesh Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://ysrrythubharosa.ap.gov.in/",
+    "officialLink": "https://ysrrythubharosa.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "andhra-pradesh-health-01",
+    "name": "Andhra Pradesh State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.ysraarogyasri.ap.gov.in/",
+    "officialLink": "https://www.ysraarogyasri.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "andhra-pradesh-housing-01",
+    "name": "Andhra Pradesh Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://gsws-nbm.ap.gov.in/",
+    "officialLink": "https://gsws-nbm.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "andhra-pradesh-senior-01",
+    "name": "Andhra Pradesh Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://gsws-nbm.ap.gov.in/",
+    "officialLink": "https://gsws-nbm.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "andhra-pradesh-skill-01",
+    "name": "Andhra Pradesh Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://gsws-nbm.ap.gov.in/",
+    "officialLink": "https://gsws-nbm.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "andhra-pradesh-food-01",
+    "name": "Andhra Pradesh Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Andhra Pradesh)",
+    "ministry": "Government of Andhra Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Andhra Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Andhra Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Andhra Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://epdsap.ap.gov.in/",
+    "officialLink": "https://epdsap.ap.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Andhra Pradesh",
+    "tags": [
+      "andhra-pradesh",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "br-saat-nishchay",
+    "name": "Saat Nishchay / Student Credit Support Facilitation",
+    "nameHindi": "सात निश्चय छात्र सहायता",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Education and youth-focused state support programmes",
+    "description": "Bihar's education and youth development interventions under state priority programmes.",
+    "eligibility": [
+      "Bihar domicile student",
+      "Scheme-specific academic criteria"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Domicile",
+      "Academic certificates",
+      "Bank account"
+    ],
+    "howToApply": "1. Apply via Bihar education / DBT portals\n2. Verification\n3. Benefit transfer\n\nApply / register on the official portal: https://serviceonline.bihar.gov.in/",
+    "officialLink": "https://serviceonline.bihar.gov.in/",
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "education",
+      "bihar"
+    ],
+    "popularityScore": 79
+  },
+  {
+    "id": "br-har-ghar-nal",
+    "name": "Har Ghar Nal Ka Jal",
+    "nameHindi": "हर घर नल का जल",
+    "ministry": "Government of Bihar - Public Health Engineering",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "rural",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Piped drinking water connections for households",
+    "description": "State mission for household tap water connections across Bihar.",
+    "eligibility": [
+      "Household in covered habitation",
+      "As per PHED survey"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Address proof"
+    ],
+    "howToApply": "1. Covered under village / ward implementation\n2. Register grievance if connection pending\n3. Connection by implementing agency\n\nApply / register on the official portal: https://phed.bihar.gov.in/",
+    "officialLink": "https://phed.bihar.gov.in/",
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "water",
+      "bihar"
+    ],
+    "popularityScore": 81
+  },
+  {
+    "id": "bihar-education-01",
+    "name": "Bihar Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.educationbihar.gov.in/",
+    "officialLink": "https://www.educationbihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "bihar-women-01",
+    "name": "Bihar Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://serviceonline.bihar.gov.in/",
+    "officialLink": "https://serviceonline.bihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "bihar-farmer-01",
+    "name": "Bihar Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://dbtagriculture.bihar.gov.in/",
+    "officialLink": "https://dbtagriculture.bihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "bihar-health-01",
+    "name": "Bihar State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://statehealthsocietybihar.org/",
+    "officialLink": "https://statehealthsocietybihar.org/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "bihar-housing-01",
+    "name": "Bihar Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://serviceonline.bihar.gov.in/",
+    "officialLink": "https://serviceonline.bihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "bihar-senior-01",
+    "name": "Bihar Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://serviceonline.bihar.gov.in/",
+    "officialLink": "https://serviceonline.bihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "bihar-skill-01",
+    "name": "Bihar Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://serviceonline.bihar.gov.in/",
+    "officialLink": "https://serviceonline.bihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "bihar-food-01",
+    "name": "Bihar Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Bihar)",
+    "ministry": "Government of Bihar",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Bihar to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Bihar resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Bihar portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://epos.bihar.gov.in/",
+    "officialLink": "https://epos.bihar.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Bihar",
+    "tags": [
+      "bihar",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "gj-mukhyamantri-mahila",
+    "name": "Mukhyamantri Mahila Utkarsh Yojana",
+    "nameHindi": "मुख्यमंत्री महिला उत्कर्ष योजना",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "finance",
+      "business"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Interest-free loans / revolving fund support for women's groups",
+    "description": "Gujarat scheme enabling women's savings groups to access interest-free working capital.",
+    "eligibility": [
+      "Women's group / sakhi mandal member",
+      "Gujarat resident"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Group registration",
+      "Bank details"
+    ],
+    "howToApply": "1. Form / join eligible women's group\n2. Apply via district office / portal\n3. Loan disbursed to group account\n\nApply / register on the official portal: https://www.digitalgujarat.gov.in/",
+    "officialLink": "https://www.digitalgujarat.gov.in/",
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "women",
+      "loan",
+      "gujarat"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "gj-kisan-sahay",
+    "name": "Mukhya Mantri Kisan Sahay Yojana",
+    "nameHindi": "मुख्यमंत्री किसान सहाय योजना",
+    "ministry": "Government of Gujarat - Agriculture",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Crop loss assistance for notified calamities",
+    "description": "State assistance to farmers for crop damage due to drought, excess rain and related events.",
+    "eligibility": [
+      "Registered farmer in Gujarat",
+      "Crop loss in notified area"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Land records",
+      "Bank account",
+      "Crop details"
+    ],
+    "howToApply": "1. Register crop details as required\n2. Damage assessment by authorities\n3. Assistance via DBT\n\nApply / register on the official portal: https://ikhedut.gujarat.gov.in/",
+    "officialLink": "https://ikhedut.gujarat.gov.in/",
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "agriculture",
+      "gujarat"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "gujarat-education-01",
+    "name": "Gujarat Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.digitalgujarat.gov.in/",
+    "officialLink": "https://www.digitalgujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "gujarat-women-01",
+    "name": "Gujarat Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.digitalgujarat.gov.in/",
+    "officialLink": "https://www.digitalgujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "gujarat-farmer-01",
+    "name": "Gujarat Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://ikhedut.gujarat.gov.in/",
+    "officialLink": "https://ikhedut.gujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "gujarat-health-01",
+    "name": "Gujarat State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://gujhealth.gujarat.gov.in/",
+    "officialLink": "https://gujhealth.gujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "gujarat-housing-01",
+    "name": "Gujarat Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.digitalgujarat.gov.in/",
+    "officialLink": "https://www.digitalgujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "gujarat-senior-01",
+    "name": "Gujarat Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.digitalgujarat.gov.in/",
+    "officialLink": "https://www.digitalgujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "gujarat-skill-01",
+    "name": "Gujarat Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.digitalgujarat.gov.in/",
+    "officialLink": "https://www.digitalgujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "gujarat-food-01",
+    "name": "Gujarat Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Gujarat)",
+    "ministry": "Government of Gujarat",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Gujarat to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Gujarat resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Gujarat portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://fcs.gujarat.gov.in/",
+    "officialLink": "https://fcs.gujarat.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Gujarat",
+    "tags": [
+      "gujarat",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "ka-anna-bhagya",
+    "name": "Anna Bhagya Scheme",
+    "nameHindi": "अन्न भाग्य योजना",
+    "ministry": "Government of Karnataka - Food & Civil Supplies",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised / free foodgrains for eligible ration card holders",
+    "description": "Karnataka food security scheme providing rice and essentials to priority households.",
+    "eligibility": [
+      "Valid Karnataka ration card",
+      "Priority / eligible household category"
+    ],
+    "documents": [
+      "Ration card",
+      "Aadhaar"
+    ],
+    "howToApply": "1. Ensure active ration card\n2. Collect entitlement at fair price shop\n3. Update details via food department portal if needed\n\nApply / register on the official portal: https://ahara.kar.nic.in/",
+    "officialLink": "https://ahara.kar.nic.in/",
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "food",
+      "ration",
+      "karnataka"
+    ],
+    "popularityScore": 91
+  },
+  {
+    "id": "ka-gruhalakshmi",
+    "name": "Gruha Lakshmi Scheme",
+    "nameHindi": "गृह लक्ष्मी योजना",
+    "ministry": "Government of Karnataka - Women & Child Development",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly financial assistance to eligible woman head of family",
+    "description": "Direct benefit support for women heads of BPL / eligible families in Karnataka.",
+    "eligibility": [
+      "Woman head of family",
+      "Eligible ration card category",
+      "Karnataka resident"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Ration card",
+      "Bank account"
+    ],
+    "howToApply": "1. Apply via Seva Sindhu / Gruha Lakshmi portal\n2. e-KYC verification\n3. Receive DBT\n\nApply / register on the official portal: https://sevasindhu.karnataka.gov.in/",
+    "officialLink": "https://sevasindhu.karnataka.gov.in/",
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "women",
+      "dbt",
+      "karnataka"
+    ],
+    "popularityScore": 93
+  },
+  {
+    "id": "karnataka-education-01",
+    "name": "Karnataka Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://ssp.karnataka.gov.in/",
+    "officialLink": "https://ssp.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "karnataka-women-01",
+    "name": "Karnataka Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sevasindhu.karnataka.gov.in/",
+    "officialLink": "https://sevasindhu.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "karnataka-farmer-01",
+    "name": "Karnataka Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://raitamitra.karnataka.gov.in/",
+    "officialLink": "https://raitamitra.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "karnataka-health-01",
+    "name": "Karnataka State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://arogya.karnataka.gov.in/",
+    "officialLink": "https://arogya.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "karnataka-housing-01",
+    "name": "Karnataka Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://ashraya.karnataka.gov.in/",
+    "officialLink": "https://ashraya.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "karnataka-senior-01",
+    "name": "Karnataka Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sevasindhu.karnataka.gov.in/",
+    "officialLink": "https://sevasindhu.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "karnataka-skill-01",
+    "name": "Karnataka Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sevasindhu.karnataka.gov.in/",
+    "officialLink": "https://sevasindhu.karnataka.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "karnataka-food-01",
+    "name": "Karnataka Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Karnataka)",
+    "ministry": "Government of Karnataka",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Karnataka to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Karnataka resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Karnataka portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://ahara.kar.nic.in/",
+    "officialLink": "https://ahara.kar.nic.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Karnataka",
+    "tags": [
+      "karnataka",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "kl-karunya",
+    "name": "Karunya Arogya Suraksha Padhathi",
+    "nameHindi": "करुण्या आरोग्य सुरक्षा पद्धति",
+    "ministry": "Government of Kerala - Health",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Health insurance cover aligned with AB-PMJAY for Kerala families",
+    "description": "Kerala's comprehensive health protection scheme for secondary and tertiary care.",
+    "eligibility": [
+      "Eligible Kerala household as per scheme list"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Ration card",
+      "ABHA / scheme card"
+    ],
+    "howToApply": "1. Verify eligibility\n2. Generate card if required\n3. Treatment at empaneled hospitals\n\nApply / register on the official portal: https://sha.kerala.gov.in/",
+    "officialLink": "https://sha.kerala.gov.in/",
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "health",
+      "kerala"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "kl-life-mission",
+    "name": "Life Mission Housing",
+    "nameHindi": "लाइफ मिशन आवास",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Housing assistance for landless / homeless eligible families",
+    "description": "Kerala Life Mission aims to provide safe housing to homeless and landless families.",
+    "eligibility": [
+      "Homeless / inadequate housing",
+      "Kerala resident",
+      "Priority category norms"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Income / priority proof",
+      "Land documents if any"
+    ],
+    "howToApply": "1. Apply via Life Mission / local body\n2. Verification\n3. Allotment / construction support\n\nApply / register on the official portal: https://lifemission.kerala.gov.in/",
+    "officialLink": "https://lifemission.kerala.gov.in/",
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "housing",
+      "kerala"
+    ],
+    "popularityScore": 83
+  },
+  {
+    "id": "kerala-education-01",
+    "name": "Kerala Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.scholarships.gov.in/",
+    "officialLink": "https://www.scholarships.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "kerala-women-01",
+    "name": "Kerala Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://wcd.kerala.gov.in/",
+    "officialLink": "https://wcd.kerala.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "kerala-farmer-01",
+    "name": "Kerala Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://keralaagriculture.gov.in/",
+    "officialLink": "https://keralaagriculture.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "kerala-health-01",
+    "name": "Kerala State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sha.kerala.gov.in/",
+    "officialLink": "https://sha.kerala.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "kerala-housing-01",
+    "name": "Kerala Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://lifemission.kerala.gov.in/",
+    "officialLink": "https://lifemission.kerala.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "kerala-senior-01",
+    "name": "Kerala Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sha.kerala.gov.in/",
+    "officialLink": "https://sha.kerala.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "kerala-skill-01",
+    "name": "Kerala Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://keralaknowledgeeconomy.org/",
+    "officialLink": "https://keralaknowledgeeconomy.org/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "kerala-food-01",
+    "name": "Kerala Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Kerala)",
+    "ministry": "Government of Kerala",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Kerala to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Kerala resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Kerala portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://civilsupplieskerala.gov.in/",
+    "officialLink": "https://civilsupplieskerala.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Kerala",
+    "tags": [
+      "kerala",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "mp-ladli-behna",
+    "name": "Ladli Behna Yojana",
+    "nameHindi": "लाड़ली बहना योजना",
+    "ministry": "Government of Madhya Pradesh - Women & Child Development",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly financial assistance to eligible women",
+    "description": "MP scheme providing DBT support to married women meeting eligibility norms.",
+    "eligibility": [
+      "Married woman",
+      "Age criteria as notified",
+      "MP resident",
+      "Family income norms"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Samagra ID",
+      "Husband/family details",
+      "Bank account"
+    ],
+    "howToApply": "1. Register on Ladli Behna portal / camp\n2. e-KYC\n3. Monthly DBT\n\nApply / register on the official portal: https://cmladlibahna.mp.gov.in/",
+    "officialLink": "https://cmladlibahna.mp.gov.in/",
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "women",
+      "madhya-pradesh"
+    ],
+    "popularityScore": 94
+  },
+  {
+    "id": "madhya-pradesh-education-01",
+    "name": "Madhya Pradesh Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://scholarship.mp.nic.in/",
+    "officialLink": "https://scholarship.mp.nic.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "madhya-pradesh-women-01",
+    "name": "Madhya Pradesh Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://cmladlibahna.mp.gov.in/",
+    "officialLink": "https://cmladlibahna.mp.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "madhya-pradesh-farmer-01",
+    "name": "Madhya Pradesh Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://mpkrishi.mp.gov.in/",
+    "officialLink": "https://mpkrishi.mp.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "madhya-pradesh-health-01",
+    "name": "Madhya Pradesh State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.nhmmp.gov.in/",
+    "officialLink": "https://www.nhmmp.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "madhya-pradesh-housing-01",
+    "name": "Madhya Pradesh Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.mpedistrict.gov.in/",
+    "officialLink": "https://www.mpedistrict.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "madhya-pradesh-senior-01",
+    "name": "Madhya Pradesh Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.mpedistrict.gov.in/",
+    "officialLink": "https://www.mpedistrict.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "madhya-pradesh-skill-01",
+    "name": "Madhya Pradesh Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.mpedistrict.gov.in/",
+    "officialLink": "https://www.mpedistrict.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "madhya-pradesh-food-01",
+    "name": "Madhya Pradesh Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.mpedistrict.gov.in/",
+    "officialLink": "https://www.mpedistrict.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "madhya-pradesh-startup-01",
+    "name": "Madhya Pradesh Startup / Self-Employment Loan Facilitation",
+    "nameHindi": "स्टार्टअप / स्वरोजगार ऋण सुविधा (Madhya Pradesh)",
+    "ministry": "Government of Madhya Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "startup-business",
+      "business-loans"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Interest subsidy / collateral facilitation for micro enterprises",
+    "description": "Startup / Self-Employment Loan Facilitation implemented by the Government of Madhya Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Madhya Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Madhya Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.mpedistrict.gov.in/",
+    "officialLink": "https://www.mpedistrict.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Madhya Pradesh",
+    "tags": [
+      "madhya-pradesh",
+      "startup-business",
+      "business-loans"
+    ],
+    "popularityScore": 76
+  },
+  {
+    "id": "mh-mahadbt-scholarship",
+    "name": "MahaDBT Scholarships",
+    "nameHindi": "महाडीबीटी छात्रवृत्ति",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": 800000,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Direct benefit transfer of state scholarships",
+    "description": "Maharashtra Direct Benefit Transfer portal for education and other welfare scholarships.",
+    "eligibility": [
+      "Maharashtra domicile",
+      "Scheme-specific academic and income criteria"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Domicile",
+      "Income certificate",
+      "Caste certificate if required"
+    ],
+    "howToApply": "1. Register on mahadbt.maharashtra.gov.in\n2. Select scholarship\n3. Submit with college verification\n\nApply / register on the official portal: https://mahadbt.maharashtra.gov.in/",
+    "officialLink": "https://mahadbt.maharashtra.gov.in/",
+    "deadline": "As per MahaDBT calendar",
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "scholarship",
+      "maharashtra"
+    ],
+    "popularityScore": 86
+  },
+  {
+    "id": "mh-shravan-bal",
+    "name": "Shravan Bal Seva Rajya Nivruttivetan Yojana",
+    "nameHindi": "श्रवण बाल सेवा राज्य निवृत्तिवेतन योजना",
+    "ministry": "Government of Maharashtra - Social Justice",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "social-security",
+      "senior"
+    ],
+    "incomeLimit": 21000,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension for eligible senior citizens",
+    "description": "State pension scheme for destitute elderly citizens in Maharashtra.",
+    "eligibility": [
+      "Age 65+",
+      "Maharashtra resident",
+      "Income within prescribed limit"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Age proof",
+      "Income certificate",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Apply at local tehsil / online social welfare portal\n2. Verification by authorities\n3. Pension credited to bank\n\nApply / register on the official portal: https://sjsa.maharashtra.gov.in/",
+    "officialLink": "https://sjsa.maharashtra.gov.in/",
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "pension",
+      "senior",
+      "maharashtra"
+    ],
+    "popularityScore": 84
+  },
+  {
+    "id": "maharashtra-education-01",
+    "name": "Maharashtra Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://mahadbt.maharashtra.gov.in/",
+    "officialLink": "https://mahadbt.maharashtra.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "maharashtra-women-01",
+    "name": "Maharashtra Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://aaplesarkar.mahaonline.gov.in/",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "maharashtra-farmer-01",
+    "name": "Maharashtra Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://mahadbt.maharashtra.gov.in/",
+    "officialLink": "https://mahadbt.maharashtra.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "maharashtra-health-01",
+    "name": "Maharashtra State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.jeevandayee.gov.in/",
+    "officialLink": "https://www.jeevandayee.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "maharashtra-housing-01",
+    "name": "Maharashtra Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://aaplesarkar.mahaonline.gov.in/",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "maharashtra-senior-01",
+    "name": "Maharashtra Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sjsa.maharashtra.gov.in/",
+    "officialLink": "https://sjsa.maharashtra.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "maharashtra-skill-01",
+    "name": "Maharashtra Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://aaplesarkar.mahaonline.gov.in/",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "maharashtra-food-01",
+    "name": "Maharashtra Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Maharashtra)",
+    "ministry": "Government of Maharashtra",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Maharashtra to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Maharashtra resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Maharashtra portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://rcms.maharashtra.gov.in/",
+    "officialLink": "https://rcms.maharashtra.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Maharashtra",
+    "tags": [
+      "maharashtra",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "pb-ma-bhago",
+    "name": "Mai Bhago Istri Shakti Scheme",
+    "nameHindi": "माई भागो स्त्री शक्ति योजना",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "business",
+      "finance"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Skill and livelihood support for women entrepreneurs",
+    "description": "Punjab initiative supporting women's self-employment and skill development.",
+    "eligibility": [
+      "Women resident of Punjab",
+      "Scheme-specific training / business criteria"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence proof",
+      "Bank account"
+    ],
+    "howToApply": "1. Apply via Punjab women / skill department portals\n2. Training or loan facilitation\n3. Disbursement after verification\n\nApply / register on the official portal: https://connect.punjab.gov.in/",
+    "officialLink": "https://connect.punjab.gov.in/",
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "women",
+      "punjab"
+    ],
+    "popularityScore": 76
+  },
+  {
+    "id": "pb-smart-ration",
+    "name": "Punjab Smart Ration / Food Security",
+    "nameHindi": "पंजाब स्मार्ट राशन",
+    "ministry": "Government of Punjab - Food & Civil Supplies",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority households",
+    "description": "State PDS entitlements for eligible ration card holders in Punjab.",
+    "eligibility": [
+      "Valid Punjab ration card",
+      "Priority household"
+    ],
+    "documents": [
+      "Ration card",
+      "Aadhaar"
+    ],
+    "howToApply": "1. Maintain active ration card\n2. Collect at FPS\n3. Update details via food department services\n\nApply / register on the official portal: https://foodsuppb.gov.in/",
+    "officialLink": "https://foodsuppb.gov.in/",
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "food",
+      "punjab"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "punjab-education-01",
+    "name": "Punjab Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.pseb.ac.in/",
+    "officialLink": "https://www.pseb.ac.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "punjab-women-01",
+    "name": "Punjab Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://connect.punjab.gov.in/",
+    "officialLink": "https://connect.punjab.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "punjab-farmer-01",
+    "name": "Punjab Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://agripb.gov.in/",
+    "officialLink": "https://agripb.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "punjab-health-01",
+    "name": "Punjab State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://connect.punjab.gov.in/",
+    "officialLink": "https://connect.punjab.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "punjab-housing-01",
+    "name": "Punjab Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://connect.punjab.gov.in/",
+    "officialLink": "https://connect.punjab.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "punjab-senior-01",
+    "name": "Punjab Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://connect.punjab.gov.in/",
+    "officialLink": "https://connect.punjab.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "punjab-skill-01",
+    "name": "Punjab Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://connect.punjab.gov.in/",
+    "officialLink": "https://connect.punjab.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "punjab-food-01",
+    "name": "Punjab Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Punjab)",
+    "ministry": "Government of Punjab",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Punjab to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Punjab resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Punjab portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://foodsuppb.gov.in/",
+    "officialLink": "https://foodsuppb.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Punjab",
+    "tags": [
+      "punjab",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "rj-chiranjeevi",
+    "name": "Chiranjeevi Health Insurance Scheme",
+    "nameHindi": "चिरंजीवी स्वास्थ्य बीमा योजना",
+    "ministry": "Government of Rajasthan - Medical & Health",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless health cover for eligible Rajasthan families",
+    "description": "Flagship health insurance scheme of Rajasthan for secondary and tertiary care.",
+    "eligibility": [
+      "Rajasthan resident",
+      "Eligible family under scheme norms"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Jan Aadhaar / family ID",
+      "Ration card"
+    ],
+    "howToApply": "1. Check eligibility on Chiranjeevi portal\n2. Link Jan Aadhaar\n3. Avail care at empaneled hospitals\n\nApply / register on the official portal: https://chiranjeevi.rajasthan.gov.in/",
+    "officialLink": "https://chiranjeevi.rajasthan.gov.in/",
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "health",
+      "rajasthan"
+    ],
+    "popularityScore": 95
+  },
+  {
+    "id": "rj-indira-gandhi-urban",
+    "name": "Indira Gandhi Urban Employment Guarantee",
+    "nameHindi": "इंदिरा गांधी शहरी रोजगार गारंटी",
+    "ministry": "Government of Rajasthan - Local Self Government",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "employment",
+      "urban"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Guaranteed wage employment days for urban households",
+    "description": "Urban employment guarantee programme providing work opportunities in Rajasthan cities.",
+    "eligibility": [
+      "Urban household in Rajasthan",
+      "Adult willing to do unskilled/semi-skilled work"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Jan Aadhaar",
+      "Address proof"
+    ],
+    "howToApply": "1. Register at urban local body / portal\n2. Demand work\n3. Receive wages via DBT\n\nApply / register on the official portal: https://emitra.rajasthan.gov.in/",
+    "officialLink": "https://emitra.rajasthan.gov.in/",
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "employment",
+      "urban",
+      "rajasthan"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "rajasthan-education-01",
+    "name": "Rajasthan Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sso.rajasthan.gov.in/",
+    "officialLink": "https://sso.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "rajasthan-women-01",
+    "name": "Rajasthan Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://sso.rajasthan.gov.in/",
+    "officialLink": "https://sso.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "rajasthan-farmer-01",
+    "name": "Rajasthan Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://agriculture.rajasthan.gov.in/",
+    "officialLink": "https://agriculture.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "rajasthan-health-01",
+    "name": "Rajasthan State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://chiranjeevi.rajasthan.gov.in/",
+    "officialLink": "https://chiranjeevi.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "rajasthan-housing-01",
+    "name": "Rajasthan Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://urban.rajasthan.gov.in/",
+    "officialLink": "https://urban.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "rajasthan-senior-01",
+    "name": "Rajasthan Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://emitra.rajasthan.gov.in/",
+    "officialLink": "https://emitra.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "rajasthan-skill-01",
+    "name": "Rajasthan Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://rajevas.rajasthan.gov.in/",
+    "officialLink": "https://rajevas.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "rajasthan-food-01",
+    "name": "Rajasthan Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Rajasthan)",
+    "ministry": "Government of Rajasthan",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Rajasthan to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Rajasthan resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Rajasthan portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://food.rajasthan.gov.in/",
+    "officialLink": "https://food.rajasthan.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Rajasthan",
+    "tags": [
+      "rajasthan",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "tn-pudhumai-penn",
+    "name": "Pudhumai Penn Scheme",
+    "nameHindi": "पुधुमै पेण योजना",
+    "ministry": "Government of Tamil Nadu - Higher Education",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "women",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "₹1,000/month for eligible girl students in higher education",
+    "description": "Tamil Nadu scheme supporting girl students who studied in government schools to pursue higher education.",
+    "eligibility": [
+      "Girl student",
+      "Studied Classes 6–12 in government school",
+      "Enrolled in recognized higher education"
+    ],
+    "documents": [
+      "Aadhaar",
+      "School certificates",
+      "College ID",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Apply via Tamil Nadu e-governance / higher education portal\n2. Upload documents\n3. College verification\n\nApply / register on the official portal: https://pudhumaipenn.tn.gov.in/",
+    "officialLink": "https://pudhumaipenn.tn.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state guidelines"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "women",
+      "education",
+      "tamil-nadu"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "tn-chief-minister-farmers",
+    "name": "Chief Minister's Farmer Security Scheme",
+    "nameHindi": "मुख्यमंत्री किसान सुरक्षा योजना (तमिलनाडु)",
+    "ministry": "Government of Tamil Nadu - Agriculture",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Financial assistance and welfare benefits for enrolled farmers",
+    "description": "State farmer welfare support covering assistance for farming households in Tamil Nadu.",
+    "eligibility": [
+      "Registered farmer in Tamil Nadu",
+      "Valid land / cultivation records as applicable"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Land / cultivation proof",
+      "Bank account"
+    ],
+    "howToApply": "1. Register at local agriculture office / Uzhavan app as applicable\n2. Submit KYC\n3. Await verification\n\nApply / register on the official portal: https://www.tnagriculture.in/",
+    "officialLink": "https://www.tnagriculture.in/",
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "agriculture",
+      "tamil-nadu"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "tamil-nadu-education-01",
+    "name": "Tamil Nadu Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://pudhumaipenn.tn.gov.in/",
+    "officialLink": "https://pudhumaipenn.tn.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "tamil-nadu-women-01",
+    "name": "Tamil Nadu Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.tnsocialwelfare.tn.gov.in/",
+    "officialLink": "https://www.tnsocialwelfare.tn.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "tamil-nadu-farmer-01",
+    "name": "Tamil Nadu Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.tnagriculture.in/",
+    "officialLink": "https://www.tnagriculture.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "tamil-nadu-health-01",
+    "name": "Tamil Nadu State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.cmchistn.com/",
+    "officialLink": "https://www.cmchistn.com/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "tamil-nadu-housing-01",
+    "name": "Tamil Nadu Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.tnesevai.tn.gov.in/",
+    "officialLink": "https://www.tnesevai.tn.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "tamil-nadu-senior-01",
+    "name": "Tamil Nadu Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.tnesevai.tn.gov.in/",
+    "officialLink": "https://www.tnesevai.tn.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "tamil-nadu-skill-01",
+    "name": "Tamil Nadu Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.tnesevai.tn.gov.in/",
+    "officialLink": "https://www.tnesevai.tn.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "tamil-nadu-food-01",
+    "name": "Tamil Nadu Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Tamil Nadu)",
+    "ministry": "Government of Tamil Nadu",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Tamil Nadu to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Tamil Nadu resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Tamil Nadu portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://tnpds.gov.in/",
+    "officialLink": "https://tnpds.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Tamil Nadu",
+    "tags": [
+      "tamil-nadu",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "up-kanya-sumangala",
+    "name": "Mukhyamantri Kanya Sumangala Yojana",
+    "nameHindi": "मुख्यमंत्री कन्या सुमंगला योजना",
+    "ministry": "Government of Uttar Pradesh - Women Welfare",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "education",
+      "social-security"
+    ],
+    "incomeLimit": 300000,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Staged financial assistance for girl child milestones",
+    "description": "UP scheme providing monetary support at birth, vaccination, education milestones for girls.",
+    "eligibility": [
+      "Girl child of UP resident family",
+      "Income within limit",
+      "Max 2 girls per family typically"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Birth certificate",
+      "Income certificate",
+      "Bank account"
+    ],
+    "howToApply": "1. Apply on UP women welfare / Madad portal\n2. Upload documents\n3. Installments after verification\n\nApply / register on the official portal: https://mksy.up.gov.in/",
+    "officialLink": "https://mksy.up.gov.in/",
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "women",
+      "girl-child",
+      "uttar-pradesh"
+    ],
+    "popularityScore": 89
+  },
+  {
+    "id": "up-svanidhi-plus-state",
+    "name": "UP Street Vendor Support (State top-up)",
+    "nameHindi": "उत्तर प्रदेश स्ट्रीट वेंडर सहायता",
+    "ministry": "Government of Uttar Pradesh - Urban Development",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "business",
+      "urban",
+      "finance"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Working capital support facilitation for street vendors",
+    "description": "State facilitation for street vendors aligned with PM SVANidhi and local municipal support.",
+    "eligibility": [
+      "Identified street vendor",
+      "UP urban area"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Vendor certificate / LOI",
+      "Bank account"
+    ],
+    "howToApply": "1. Approach ULB / PM SVANidhi portal\n2. Complete KYC\n3. Loan via partner bank\n\nApply / register on the official portal: https://pmsvanidhi.mohua.gov.in/",
+    "officialLink": "https://pmsvanidhi.mohua.gov.in/",
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "vendor",
+      "urban",
+      "uttar-pradesh"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "uttar-pradesh-education-01",
+    "name": "Uttar Pradesh Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://scholarship.up.gov.in/",
+    "officialLink": "https://scholarship.up.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "uttar-pradesh-women-01",
+    "name": "Uttar Pradesh Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://mksy.up.gov.in/",
+    "officialLink": "https://mksy.up.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "uttar-pradesh-farmer-01",
+    "name": "Uttar Pradesh Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://upagripardarshi.gov.in/",
+    "officialLink": "https://upagripardarshi.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "uttar-pradesh-health-01",
+    "name": "Uttar Pradesh State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://prd.up.nic.in/",
+    "officialLink": "https://prd.up.nic.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "uttar-pradesh-housing-01",
+    "name": "Uttar Pradesh Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://upbhulekh.gov.in/",
+    "officialLink": "https://upbhulekh.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "uttar-pradesh-senior-01",
+    "name": "Uttar Pradesh Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://edistrict.up.gov.in/",
+    "officialLink": "https://edistrict.up.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "uttar-pradesh-skill-01",
+    "name": "Uttar Pradesh Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://edistrict.up.gov.in/",
+    "officialLink": "https://edistrict.up.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "uttar-pradesh-food-01",
+    "name": "Uttar Pradesh Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (Uttar Pradesh)",
+    "ministry": "Government of Uttar Pradesh",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of Uttar Pradesh to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "Uttar Pradesh resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official Uttar Pradesh portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://fcs.up.gov.in/",
+    "officialLink": "https://fcs.up.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "Uttar Pradesh",
+    "tags": [
+      "uttar-pradesh",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  },
+  {
+    "id": "wb-kanyashree",
+    "name": "Kanyashree Prakalpa",
+    "nameHindi": "कन्याश्री प्रकल्प",
+    "ministry": "Government of West Bengal - Women & Child Development",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "women",
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": 120000,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship + one-time grant to continue education and delay early marriage",
+    "description": "Internationally recognised WB scheme incentivising education of adolescent girls.",
+    "eligibility": [
+      "Unmarried girl",
+      "Age criteria as per K1/K2",
+      "Family income within limit",
+      "WB resident"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Age proof",
+      "Income certificate",
+      "School certificate",
+      "Bank account"
+    ],
+    "howToApply": "1. Apply through school / Kanyashree portal\n2. Verification\n3. Scholarship via bank transfer\n\nApply / register on the official portal: https://www.wbkanyashree.gov.in/",
+    "officialLink": "https://www.wbkanyashree.gov.in/",
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "women",
+      "education",
+      "west-bengal"
+    ],
+    "popularityScore": 96
+  },
+  {
+    "id": "wb-swasthya-sathi",
+    "name": "Swasthya Sathi",
+    "nameHindi": "स्वास्थ्य साथी",
+    "ministry": "Government of West Bengal - Health",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless health cover for enrolled families",
+    "description": "West Bengal state health scheme providing hospitalization benefits via smart card.",
+    "eligibility": [
+      "Enrolled WB family",
+      "Smart card holders"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Swasthya Sathi card"
+    ],
+    "howToApply": "1. Check enrollment status\n2. Visit empaneled hospital\n3. Cashless treatment with card\n\nApply / register on the official portal: https://swasthyasathi.wb.gov.in/",
+    "officialLink": "https://swasthyasathi.wb.gov.in/",
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "health",
+      "west-bengal"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "west-bengal-education-01",
+    "name": "West Bengal Student Merit Scholarship",
+    "nameHindi": "छात्र मेरिट छात्रवृत्ति (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "education",
+      "scholarship"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Annual scholarship support for meritorious students",
+    "description": "Student Merit Scholarship implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.wbkanyashree.gov.in/",
+    "officialLink": "https://www.wbkanyashree.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "education",
+      "scholarship"
+    ],
+    "popularityScore": 82
+  },
+  {
+    "id": "west-bengal-women-01",
+    "name": "West Bengal Women Empowerment Assistance",
+    "nameHindi": "महिला सशक्तिकरण सहायता (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "women",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly / milestone financial assistance for eligible women",
+    "description": "Women Empowerment Assistance implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.wbkanyashree.gov.in/",
+    "officialLink": "https://www.wbkanyashree.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "women",
+      "social-security"
+    ],
+    "popularityScore": 88
+  },
+  {
+    "id": "west-bengal-farmer-01",
+    "name": "West Bengal Farmer Income Support",
+    "nameHindi": "किसान आय सहायता (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "agriculture"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Seasonal investment support via DBT for registered farmers",
+    "description": "Farmer Income Support implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.banglarbhumi.gov.in/",
+    "officialLink": "https://www.banglarbhumi.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "agriculture"
+    ],
+    "popularityScore": 90
+  },
+  {
+    "id": "west-bengal-health-01",
+    "name": "West Bengal State Health Cover",
+    "nameHindi": "राज्य स्वास्थ्य सुरक्षा (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "health",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Cashless hospitalisation cover for eligible families",
+    "description": "State Health Cover implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://swasthyasathi.wb.gov.in/",
+    "officialLink": "https://swasthyasathi.wb.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "health",
+      "social-security"
+    ],
+    "popularityScore": 92
+  },
+  {
+    "id": "west-bengal-housing-01",
+    "name": "West Bengal Affordable Housing Assistance",
+    "nameHindi": "सुलभ आवास सहायता (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "youngAdult",
+      "middleAge"
+    ],
+    "sectors": [
+      "housing"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidy / construction assistance for eligible households",
+    "description": "Affordable Housing Assistance implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.wbhousing.gov.in/",
+    "officialLink": "https://www.wbhousing.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "housing"
+    ],
+    "popularityScore": 80
+  },
+  {
+    "id": "west-bengal-senior-01",
+    "name": "West Bengal Senior Citizen Pension Support",
+    "nameHindi": "वरिष्ठ नागरिक पेंशन सहायता (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "senior"
+    ],
+    "sectors": [
+      "pension",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Monthly pension support for eligible elderly citizens",
+    "description": "Senior Citizen Pension Support implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://wb.gov.in/portal/web/guest/old-age-pension",
+    "officialLink": "https://wb.gov.in/portal/web/guest/old-age-pension",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "pension",
+      "social-security"
+    ],
+    "popularityScore": 85
+  },
+  {
+    "id": "west-bengal-skill-01",
+    "name": "West Bengal Youth Skill & Employment",
+    "nameHindi": "युवा कौशल एवं रोजगार (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "teen",
+      "youngAdult"
+    ],
+    "sectors": [
+      "skill-training",
+      "employment"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Free skill training with certification and placement support",
+    "description": "Youth Skill & Employment implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://www.pbssd.gov.in/",
+    "officialLink": "https://www.pbssd.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "skill-training",
+      "employment"
+    ],
+    "popularityScore": 78
+  },
+  {
+    "id": "west-bengal-food-01",
+    "name": "West Bengal Food Security / Ration Support",
+    "nameHindi": "खाद्य सुरक्षा / राशन सहायता (West Bengal)",
+    "ministry": "Government of West Bengal",
+    "ageGroups": [
+      "teen",
+      "youngAdult",
+      "middleAge",
+      "senior"
+    ],
+    "sectors": [
+      "food",
+      "social-security"
+    ],
+    "incomeLimit": null,
+    "categories": [
+      "general",
+      "obc",
+      "sc",
+      "st"
+    ],
+    "benefit": "Subsidised foodgrains for priority ration card holders",
+    "description": "Food Security / Ration Support implemented by the Government of West Bengal to support eligible citizens. Details, income limits and application windows are notified by the concerned state department.",
+    "eligibility": [
+      "West Bengal resident / domicile as applicable",
+      "Scheme-specific eligibility as notified",
+      "Valid KYC and bank account for DBT where required"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Residence / domicile proof",
+      "Income certificate if required",
+      "Bank passbook"
+    ],
+    "howToApply": "1. Check eligibility on the official West Bengal portal\n2. Apply online / at local office with documents\n3. Complete verification and track status\n\nApply / register on the official portal: https://food.wb.gov.in/",
+    "officialLink": "https://food.wb.gov.in/",
+    "deadline": null,
+    "termsAndConditions": [
+      "Subject to state government guidelines",
+      "Benefits may vary by district / budget notification"
+    ],
+    "isState": true,
+    "state": "West Bengal",
+    "tags": [
+      "west-bengal",
+      "food",
+      "social-security"
+    ],
+    "popularityScore": 87
+  }
+]

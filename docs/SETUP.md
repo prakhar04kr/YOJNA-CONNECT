@@ -45,3 +45,12 @@ pnpm build
 ```
 
 Frontend output is written to `frontend/dist`.
+
+## Weekly sync (Sunday 12:00 AM IST)
+
+```bash
+pnpm sync:schemes
+bash deploy/cron/install-weekly-sync.sh
+```
+
+Details: [WEEKLY_SYNC.md](WEEKLY_SYNC.md)

@@ -1,0 +1,16 @@
+{
+  "name": "@workspace/scheme-sync",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weekly Sunday sync for central and state government schemes",
+  "scripts": {
+    "sync": "node src/index.js",
+    "start": "node src/index.js",
+    "sync:dry": "node src/index.js --dry-run"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mysql2": "^3.14.5"
+  }
+}

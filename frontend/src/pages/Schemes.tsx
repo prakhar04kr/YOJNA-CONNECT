@@ -17,16 +17,25 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Search, Filter, X } from "lucide-react";
 
+function readStateQuery(): string | undefined {
+  if (typeof window === "undefined") return undefined;
+  const value = new URLSearchParams(window.location.search).get("state");
+  return value ? value.trim() : undefined;
+}
+
 export default function Schemes({ isCentralOnly = false }: { isCentralOnly?: boolean }) {
   const { t } = useTranslation();
   const [, setLocation] = useLocation();
   const { ageGroup } = useAgeGroup();
+  const [stateFilter] = useState<string | undefined>(() => readStateQuery());
 
   useEffect(() => {
-    if (!ageGroup && !isCentralOnly) {
+    // Age group is required for the general browse flow, but not for
+    // central-only or state-filtered views linked from /state-schemes.
+    if (!ageGroup && !isCentralOnly && !stateFilter) {
       setLocation("/");
     }
-  }, [ageGroup, isCentralOnly, setLocation]);
+  }, [ageGroup, isCentralOnly, stateFilter, setLocation]);
 
   const [search, setSearch] = useState("");
   const [debouncedSearch, setDebouncedSearch] = useState("");
@@ -38,7 +47,8 @@ export default function Schemes({ isCentralOnly = false }: { isCentralOnly?: boo
     return () => clearTimeout(timer);
   }, [search]);
 
-  const activeAgeGroup = isCentralOnly ? undefined : ageGroup || undefined;
+  const activeAgeGroup =
+    isCentralOnly || stateFilter ? undefined : ageGroup || undefined;
 
   const numericIncomeLimit = incomeLimit !== "all" ? parseInt(incomeLimit) : undefined;
 
@@ -46,8 +56,10 @@ export default function Schemes({ isCentralOnly = false }: { isCentralOnly?: boo
     ageGroup: activeAgeGroup,
     sector: sector !== "all" ? sector : undefined,
     incomeLimit: numericIncomeLimit,
-    isState: isCentralOnly ? false : undefined,
+    isState: isCentralOnly ? false : stateFilter ? true : undefined,
+    state: stateFilter,
     search: debouncedSearch || undefined,
+    limit: 100,
   });
 
   const { data: stats } = useGetSchemesStats();
@@ -62,8 +74,22 @@ export default function Schemes({ isCentralOnly = false }: { isCentralOnly?: boo
 
   return (
     <div className="container mx-auto px-4 py-8">
+      {stateFilter && (
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">{stateFilter} schemes</h1>
+            <p className="text-sm text-muted-foreground">
+              State welfare programmes for {stateFilter}
+            </p>
+          </div>
+          <Button variant="outline" onClick={() => setLocation("/state-schemes")}>
+            All states
+          </Button>
+        </div>
+      )}
+
       {/* Stats Bar */}
-      {!isCentralOnly && stats && (
+      {!isCentralOnly && !stateFilter && stats && (
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           <Card className="bg-primary/5 border-primary/20">
             <CardContent className="p-4 text-center">
