@@ -8,6 +8,8 @@
     "frontend": "pnpm --filter @workspace/yojana-connect dev",
     "frontend:build": "pnpm --filter @workspace/yojana-connect build",
     "backend": "pnpm --filter @workspace/backend dev",
+    "sync:schemes": "pnpm --filter @workspace/scheme-sync sync",
+    "sync:schemes:dry": "pnpm --filter @workspace/scheme-sync sync:dry",
     "build": "pnpm run typecheck && pnpm -r --if-present run build",
     "typecheck": "pnpm -r --if-present run typecheck"
   },

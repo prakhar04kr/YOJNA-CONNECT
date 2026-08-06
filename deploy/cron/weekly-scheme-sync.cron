@@ -1,0 +1,4 @@
+# Installed by deploy/cron/install-weekly-sync.sh
+# Sunday 00:00 Asia/Kolkata — central + state scheme UPSERT
+CRON_TZ=Asia/Kolkata
+0 0 * * 0 cd APP_ROOT && /usr/bin/flock -n /tmp/yojna-scheme-sync.lock -c 'corepack enable >/dev/null 2>&1; pnpm --filter @workspace/scheme-sync sync >> APP_ROOT/logs/scheme-sync.log 2>&1'

@@ -37,6 +37,7 @@ minimumReleaseAgeExclude:
 packages:
   - frontend
   - backend
+  - packages/*
 
 catalog:
   '@replit/vite-plugin-cartographer': ^0.5.1

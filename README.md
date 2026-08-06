@@ -104,6 +104,27 @@ pnpm build
 
 Frontend output is written to `frontend/dist`.
 
+## Weekly scheme updates
+
+Central and state schemes sync every **Sunday at 12:00 AM IST**.
+
+```bash
+pnpm sync:schemes
+bash deploy/cron/install-weekly-sync.sh
+```
+
+See [docs/WEEKLY_SYNC.md](docs/WEEKLY_SYNC.md).
+
+## Cloud VM deploy (Google Cloud)
+
+Same single-server layout as a DigitalOcean droplet (nginx + PM2 + MySQL):
+
+```bash
+bash deploy/gcp/setup-vm.sh
+```
+
+See [deploy/gcp/README.md](deploy/gcp/README.md).
+
 ## Documentation
 
 See [docs/SETUP.md](docs/SETUP.md) for detailed setup instructions.

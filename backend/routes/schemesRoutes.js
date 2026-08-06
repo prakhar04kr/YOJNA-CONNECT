@@ -1,7 +1,7 @@
 import { Router } from "express";
+import { asyncHandler } from "../middleware/errors.js";
 import {
   getSchemeById,
-  debugParse,
   listSchemes,
   getPopularSchemes,
   getSchemesStats,
@@ -10,11 +10,10 @@ import {
 
 const router = Router();
 
-router.get("/popular", getPopularSchemes);
-router.get("/stats", getSchemesStats);
-router.get("/:id/related", getRelatedSchemes);
-router.get("/:id", getSchemeById);
-router.get("/", listSchemes);
+router.get("/popular", asyncHandler(getPopularSchemes));
+router.get("/stats", asyncHandler(getSchemesStats));
+router.get("/:id/related", asyncHandler(getRelatedSchemes));
+router.get("/:id", asyncHandler(getSchemeById));
+router.get("/", asyncHandler(listSchemes));
 
-export { debugParse };
 export default router;
